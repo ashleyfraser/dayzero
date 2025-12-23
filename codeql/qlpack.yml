@@ -1,0 +1,4 @@
+name: blog-post
+version: 1.0.0
+dependencies:
+    codeql/cpp-all: "*"
